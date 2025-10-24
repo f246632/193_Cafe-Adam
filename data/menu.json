@@ -1,0 +1,53 @@
+{
+  "shisha": [
+    {
+      "name": "Premium Shisha",
+      "description": "Hochwertige Tabaksorten in verschiedenen Geschmacksrichtungen",
+      "price": "ab 12€"
+    },
+    {
+      "name": "Frucht Mix",
+      "description": "Erfrischende Fruchtmischungen",
+      "price": "14€"
+    },
+    {
+      "name": "Minze Variationen",
+      "description": "Klassische und moderne Minzmischungen",
+      "price": "13€"
+    }
+  ],
+  "drinks": [
+    {
+      "name": "Türkischer Tee",
+      "description": "Authentischer schwarzer Tee",
+      "price": "3€"
+    },
+    {
+      "name": "Türkischer Kaffee",
+      "description": "Traditionell zubereitet",
+      "price": "4€"
+    },
+    {
+      "name": "Fresh Juices",
+      "description": "Frisch gepresste Säfte",
+      "price": "5€"
+    },
+    {
+      "name": "Cocktails",
+      "description": "Alkoholische und alkoholfreie Cocktails",
+      "price": "ab 8€"
+    }
+  ],
+  "snacks": [
+    {
+      "name": "Mezze Platte",
+      "description": "Auswahl an orientalischen Vorspeisen",
+      "price": "12€"
+    },
+    {
+      "name": "Baklava",
+      "description": "Süßes Gebäck mit Nüssen und Honig",
+      "price": "5€"
+    }
+  ]
+}

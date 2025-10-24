@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "50+",
+  "reviews": [
+    {
+      "author": "Michael Schmidt",
+      "rating": 5,
+      "text": "Tolle Atmosphäre und exzellenter Service! Die Shisha-Auswahl ist beeindruckend und das Personal sehr freundlich. Perfekt für einen entspannten Abend mit Freunden.",
+      "date": "Oktober 2024"
+    },
+    {
+      "author": "Sarah Weber",
+      "rating": 5,
+      "text": "Mein Lieblingscafé in Wedding! Die Getränke sind großartig, die Musik ist perfekt und die Terrasse ist ein Traum. Kann ich nur empfehlen!",
+      "date": "September 2024"
+    },
+    {
+      "author": "Ahmed Hassan",
+      "rating": 4,
+      "text": "Sehr gutes Shisha-Café mit authentischer Atmosphäre. Faire Preise und gute Qualität. Werde definitiv wiederkommen.",
+      "date": "Oktober 2024"
+    }
+  ]
+}
